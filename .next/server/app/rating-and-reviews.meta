@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/rating-and-reviews/layout,_N_T_/rating-and-reviews/page,_N_T_/rating-and-reviews"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/rating-and-reviews/__PAGE__",
+    "/rating-and-reviews",
+    "/_index",
+    "/_head"
+  ]
+}

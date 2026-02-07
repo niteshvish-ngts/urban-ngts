@@ -1,0 +1,14 @@
+{
+  "/(auth)/login/page": "/login",
+  "/(auth)/otp-verify/page": "/otp-verify",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/account/page": "/account",
+  "/bookings/page": "/bookings",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/rating-and-reviews/page": "/rating-and-reviews",
+  "/service/page": "/service"
+}
